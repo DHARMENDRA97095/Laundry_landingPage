@@ -1,0 +1,292 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: Arial, sans-serif; */
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background: #fff;
+}
+
+@font-face {
+  font-family: "All Round Gothic";
+  src:
+    url("./fonts/AllRoundGothic.woff2") format("woff2"),
+    url("./fonts/AllRoundGothic.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "All Round Gothic", sans-serif !important;
+}
+
+.inner-banner {
+  position: relative;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  background-image: url("../image/banner/home-page-try.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.inner-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 0;
+}
+
+.inner-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 30, 60, 0.85),
+    rgba(0, 30, 60, 0.2)
+  );
+  z-index: 0;
+}
+
+.banner-content {
+  position: relative;
+  z-index: 2;
+  padding-top: 40px;
+}
+
+.breadcrumb-custom {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--heading-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.breadcrumb-custom a {
+  color: var(--heading-color);
+  text-decoration: none;
+}
+
+.breadcrumb-custom a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-custom .arrow {
+  color: var(--primary-color);
+  margin: 0 10px;
+}
+
+.banner-title {
+  margin-top: 15px;
+  font-size: 40px;
+  font-weight: 900;
+  color: var(--heading-color);
+}
+
+.bottom-strip {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: var(--primary-color);
+  z-index: 3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .inner-banner {
+    min-height: 280px;
+  }
+
+  .banner-title {
+    font-size: 38px;
+  }
+}
+@media (max-width: 480px) {
+  .inner-banner {
+    min-height: 220px;
+  }
+
+  .banner-title {
+    font-size: 28px;
+  }
+}
+
+/* ***************** Contact Form Section **************** */
+
+.contact-section {
+  background: var(--background-color);
+}
+
+.contact-left {
+  position: relative;
+  height: 100%;
+  padding: 60px 40px;
+  border-radius: 10px;
+  overflow: hidden;
+
+  background-image: url("../images/banner/contact_us_form.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.contact-left::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 20, 45, 0.88);
+  z-index: 0;
+}
+
+.contact-left * {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-tag {
+  color: var(--primary-color);
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 14px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.contact-left-title {
+  color: var(--heading-color);
+  font-size: 35px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.contact-left-desc {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
+  margin-top: 12px;
+}
+
+.contact-divider {
+  margin: 28px 0;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+
+.contact-info-box {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.contact-icon {
+  width: 55px;
+  height: 55px;
+  background: var(--primary-color);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--heading-color);
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.contact-info-text h5 {
+  color: var(--heading-color);
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.contact-info-text p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.contact-right {
+  padding: 20px 10px;
+}
+
+.contact-right-title {
+  font-size: 35px;
+  font-weight: 700;
+  color: var(--third-color);
+  line-height: 1.2;
+}
+
+.contact-right-desc {
+  color: #666;
+  margin-top: 14px;
+  line-height: 1.7;
+  max-width: 680px;
+}
+
+.custom-input {
+  background: var(--background-color);
+  border: none;
+  border-radius: 6px;
+  padding: 14px 14px;
+  font-size: 15px;
+  outline: none;
+  box-shadow: none !important;
+}
+
+.custom-input:focus {
+  border: 1px solid var(--primary-color);
+  background: var(--background-color);
+}
+
+.send-btn {
+  background: var(--primary-color);
+  border: none;
+  color: var(--heading-color);
+  padding: 14px 35px;
+  font-weight: 800;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.send-btn:hover {
+  background: var(--primary-color);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .contact-left {
+    padding: 40px 20px;
+  }
+
+  .contact-left-title {
+    font-size: 30px;
+  }
+
+  .contact-right-title {
+    font-size: 30px;
+  }
+}
+
+/* ******************* Map Section ***************** */
+
+.google-map {
+  width: 100%;
+  height: 500px;
+  display: block;
+}
